@@ -9,18 +9,15 @@
   <meta property="og:description" content="Política de Privacidade do Imóvel Gestor – LGPD, dados, direitos do titular.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0f172a">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'><rect width='256' height='256' rx='48' fill='%230f172a'/><path d='M40 176l48-64 40 40 56-80 32 24-72 96-40-40-32 24z' fill='%2334d399'/></svg>">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" href="icon.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="wrap">
     <header class="site">
-      <div class="logo" aria-hidden="true">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
-          <rect width="256" height="256" rx="48" fill="#0f172a"/>
-          <path d="M40 176l48-64 40 40 56-80 32 24-72 96-40-40-32 24z" fill="#22c55e"/>
-        </svg>
-      </div>
+      <img class="logo" src="icon.png" width="36" height="36" alt="" aria-hidden="true">
       <div>
         <h1>Imóvel Gestor – Documentos Legais</h1>
         <div class="muted">Última atualização: <span id="last-update">—</span></div>
@@ -63,6 +60,7 @@
         <li>Manutenções: título, descrição, prioridade, custo, datas, prestador vinculado.</li>
         <li>Prestadores: nome, telefone, e-mail, tipo de serviço, observações.</li>
         <li>Despesas: categoria, descrição, valor, datas de vencimento e pagamento.</li>
+        <li>Comprovantes e contas enviados ao recurso "Ler conta ou comprovante" (plano Max): a imagem ou o PDF enviado e os dados lidos dele, como valor, datas, nome de quem pagou ou recebeu, emissor e endereço. Também registramos cada leitura feita (data, usuário, resultado e custo), sem o conteúdo do documento, para controlar a franquia mensal.</li>
         <li>Vistorias: data, descrição, checklist, notas, possíveis fotos/arquivos.</li>
       </ul>
 
@@ -97,6 +95,7 @@
         <li>Criar, autenticar e manter contas de usuário.</li>
         <li>Permitir gestão de imóveis, contratos, inquilinos, prestadores, despesas, manutenções e vistorias.</li>
         <li>Possibilitar upload e armazenamento de arquivos e fotos.</li>
+        <li>Ler, a pedido do usuário, comprovantes e contas enviados, para sugerir a cobrança correspondente ou preencher um novo lançamento. A leitura só acontece quando o usuário envia o arquivo, e nada é gravado sem a confirmação dele.</li>
         <li>Enviar notificações relevantes ao funcionamento do serviço.</li>
         <li>Prover suporte técnico e atendimento.</li>
         <li>Controlar planos gratuito e Pro.</li>
@@ -126,8 +125,9 @@
         <li><strong>Google AdMob</strong> – exibição de anúncios no aplicativo móvel para usuários da versão gratuita.</li>
         <li><strong>Resend</strong> – envio de e-mails transacionais (recuperação de senha, confirmações).</li>
         <li><strong>Autoridade Tributária e Aduaneira (Portugal)</strong> – somente quando o assinante do plano Max pede a emissão de um recibo de renda eletrónico: enviamos os dados desse recibo (NIF do senhorio e dos inquilinos, número do contrato, período e valor) e as credenciais do subutilizador do Portal das Finanças informadas na hora. A senha segue protegida (HTTPS e cifra da AT) para as Finanças e não é guardada pelo Imóvel Gestor.</li>
+        <li><strong>OpenAI</strong> – leitura automática de comprovantes e contas no recurso "Ler conta ou comprovante" (plano Max). Recebe só o arquivo enviado pelo usuário naquele momento. Pela política da OpenAI para a API, esses dados não são usados para treinar modelos e podem ser guardados por até 30 dias para monitoramento de abuso, sendo depois eliminados.</li>
       </ul>
-      <p>Esses operadores podem tratar dados em servidores localizados fora do Brasil. Adotamos medidas para que esse tratamento esteja em conformidade com a LGPD.</p>
+      <p>Esses operadores podem tratar dados em servidores localizados fora do Brasil, inclusive nos Estados Unidos (caso da OpenAI). Adotamos medidas para que esse tratamento esteja em conformidade com a LGPD, incluindo a transferência internacional nos termos do art. 33.</p>
 
       <h2>6. Publicidade e rastreamento</h2>
       <p>O aplicativo móvel exibe anúncios do Google AdMob para usuários do plano gratuito. Assinantes do plano Pro não visualizam anúncios.</p>
@@ -141,6 +141,7 @@
       <ul>
         <li>Dados da conta são mantidos enquanto a conta estiver ativa e enquanto forem necessários à prestação do serviço.</li>
         <li>Dados de imóveis, contratos, vistorias e despesas permanecem disponíveis enquanto o usuário utilizar o serviço.</li>
+        <li>Comprovantes e contas guardados em um lançamento ficam em armazenamento privado, acessível só por links temporários de 5 minutos, até o usuário removê-los ou excluir a conta. Arquivos lidos e não guardados não ficam armazenados no Imóvel Gestor.</li>
         <li>Logs e registros de auditoria podem ser mantidos por períodos adicionais para fins de segurança e defesa de direitos.</li>
         <li>Pedidos de exclusão são analisados e atendidos, podendo haver retenção mínima exigida por lei, segurança, prevenção a fraude ou exercício regular de direitos.</li>
         <li>Backups podem manter cópias por período técnico limitado, sendo eliminadas conforme rotação programada.</li>
